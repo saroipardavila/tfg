@@ -8,7 +8,7 @@ marketplace de ecommerce orientado al alquiler de productos, basado en el
 análisis del comportamiento de los usuarios y técnicas de Ciencia de Datos y 
 aprendizaje automático.
 
-## Descripción del proyecto
+## Descripción del proyecto 🚀
 
 El objetivo del sistema es generar **recomendaciones personalizadas de productos
 y tiendas** en función de las interacciones de los usuarios dentro de la 
@@ -23,7 +23,7 @@ Para ello, se ha desarrollado un sistema híbrido que combina:
 El sistema está integrado en una **aplicación web desarrollada con Django**, 
 permitiendo la generación de recomendaciones en un entorno real.
 
-## Técnicas utilizadas
+## Técnicas utilizadas 🧠
 
 El proyecto integra distintas técnicas de Ciencia de Datos:
 
@@ -37,7 +37,7 @@ El proyecto integra distintas técnicas de Ciencia de Datos:
 * Sistemas de scoring ponderado
 * Ranking de resultados (Top-K)
 
-## Datos utilizados
+## Datos utilizados 📊
 
 Los datos provienen de eventos generados por usuarios en la plataforma:
 
@@ -50,7 +50,7 @@ Los datos provienen de eventos generados por usuarios en la plataforma:
 Cada interacción se transforma en una señal de preferencia mediante un sistema 
 de ponderación, permitiendo construir un modelo de comportamiento del usuario.
 
-## Arquitectura del sistema
+## Arquitectura del sistema 🏗️
 
 El sistema está estructurado en los siguientes componentes:
 
@@ -59,9 +59,9 @@ El sistema está estructurado en los siguientes componentes:
 * Modelo de recomendación híbrido
 * Sistema de scoring y ranking
 * API de integración con Django
-* Base de datos relacional (PostgreSQL)
+* Base de datos relacional (SQLite)
 
-## Flujo del sistema
+## Flujo del sistema ⚙️
 
 1. Recolección de eventos de usuario
 2. Procesamiento y limpieza de datos
@@ -71,7 +71,7 @@ El sistema está estructurado en los siguientes componentes:
 6. Sistema híbrido de combinación de scores
 7. Ranking final de recomendaciones (Top-K)
 
-## Evaluación del modelo
+## Evaluación del modelo 📈
 
 El sistema se evalúa mediante métricas estándar de recomendación:
 
@@ -83,18 +83,17 @@ El sistema se evalúa mediante métricas estándar de recomendación:
 Además, se considera la utilidad práctica del sistema dentro del marketplace, 
 evaluando la relevancia de las recomendaciones generadas.
 
-## Tecnologías utilizadas
+## Tecnologías utilizadas 🛠️
 
-* Python 3.x
-* Django
-* Pandas
-* NumPy
-* SciPy
-* Scikit-learn
-* PostgreSQL
-* API REST
+* [Python 3.x](https://www.python.org/)
+* [Django](https://www.djangoproject.com/)
+* [Pandas](https://pandas.pydata.org/)
+* [NumPy](https://numpy.org/)
+* [SciPy](https://scipy.org/)
+* [Scikit-learn](https://scikit-learn.org/)
+* [SQLite](https://sqlite.org/)
 
-## Estructura del repositorio
+## Estructura del repositorio 📁
 
 ```
 ├── data/                 # Datos y datasets procesados
@@ -108,15 +107,17 @@ evaluando la relevancia de las recomendaciones generadas.
 ├── utils/                # Funciones auxiliares
 ├── evaluation/           # Métricas y evaluación del sistema
 ├── manage.py             # Proyecto Django
-└── README.md
+├── README.md
+└── requirements.txt      # Librerías necesarias
 ```
 
-## Autor
+## Autor 📌
 
 **Saroi Pardavila Herrero**
+
 Trabajo Fin de Grado – Ciencia de Datos (UNIR)
 
-## Nota
+## Nota 📄
 
 Este repositorio contiene el código desarrollado exclusivamente por el autor 
 como parte del TFG. Todos los datos han sido tratados de forma anonimizada y 
