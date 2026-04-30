@@ -1,18 +1,18 @@
 # Sistema de Recomendación Personalizado
 
-Código fuente del **Trabajo Fin de Grado** de Saroi Pardavila Herrero, 
-perteneciente al Grado en Ciencia de Datos de UNIR.
+Código fuente del Trabajo Fin de Grado de Saroi Pardavila Herrero, perteneciente
+al Grado en Ciencia de Datos de UNIR.
 
-Este proyecto implementa un **sistema de recomendación personalizado** para un 
+Este proyecto implementa un sistema de recomendación personalizado para un 
 marketplace de ecommerce orientado al alquiler de productos, basado en el 
 análisis del comportamiento de los usuarios y técnicas de Ciencia de Datos y 
 aprendizaje automático.
 
 ## 🚀 Descripción del proyecto
 
-El objetivo del sistema es generar **recomendaciones personalizadas de productos
-y tiendas** en función de las interacciones de los usuarios dentro de la 
-plataforma (visualizaciones, clics, favoritos y compras).
+El objetivo del sistema es generar recomendaciones personalizadas de productos 
+en función de las interacciones de los usuarios dentro de la plataforma 
+(visualizaciones, clics, favoritos y compras).
 
 Para ello, se ha desarrollado un sistema híbrido que combina:
 
@@ -20,7 +20,7 @@ Para ello, se ha desarrollado un sistema híbrido que combina:
 * Modelos basados en contenido
 * Sistema de scoring y ranking personalizado
 
-El sistema está integrado en una **aplicación web desarrollada con Django**, 
+El sistema está integrado en una aplicación web desarrollada con Django, 
 permitiendo la generación de recomendaciones en un entorno real.
 
 ## 🧠 Técnicas utilizadas
@@ -96,24 +96,28 @@ evaluando la relevancia de las recomendaciones generadas.
 ## 📁 Estructura del repositorio
 
 ```
-├── data/                 # Datos y datasets procesados
-├── notebooks/            # Análisis exploratorio (EDA)
-├── recommender/          # Modelo de recomendación
-│   ├── collaborative.py
-│   ├── content_based.py
-│   ├── hybrid_model.py
-│   └── scoring.py
-├── api/                  # Integración con Django
-├── utils/                # Funciones auxiliares
-├── evaluation/           # Métricas y evaluación del sistema
-├── manage.py             # Proyecto Django
-├── README.md
-└── requirements.txt      # Librerías necesarias
+├── app/                     # Aplicación de Django
+│   ├── services.py          # Implementación del sistema de recomendación
+│   └── views.py             # API REST (peticiones GET, respuesta JSON)
+├── data/                    # Datasets utilizados
+│   ├── events.csv           # Dataset de interacciones
+│   ├── items.csv            # Información de productos
+│   └── users.csv            # Información de usuarios
+├── notebooks/               # Desarrollo pipeline análisis y modelado
+│   ├── 41_analisis.ipynb    # Análisis exploratorio de datos
+│   ├── 42_desarrollo.ipynb  # Construcción del sistema
+│   └── 43_evaluacion.ipynb  # Evaluación mediante métricas
+├── tfg/                     # Proyecto de Django
+│   ├── settings.py          # Configuración global
+│   └── urls.py              # Definición de endpoints
+├── manage.py                # Script de gestión de Django
+├── README.md                # Documentación del proyecto
+└── requirements.txt         # Librerías necesarias
 ```
 
 ## 📌 Autor
 
-**Saroi Pardavila Herrero**
+Saroi Pardavila Herrero
 
 Trabajo Fin de Grado – Ciencia de Datos (UNIR)
 

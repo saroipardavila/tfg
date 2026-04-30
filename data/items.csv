@@ -1,4 +1,4 @@
-item_id,category,price,brand,location
+item_id,category,price,brand,city
 item_0,tools,304,Sony,Madrid
 item_1,home,395,Zara,Valencia
 item_2,tools,396,Zara,Bilbao
